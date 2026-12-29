@@ -2,7 +2,9 @@
 
 Control a presentation with hand gestures. A small neural network runs on the ESP32 itself and sends only the gesture name to the laptop.
 
-[Watch the demo](gesture-demo.mp4)
+
+https://github.com/user-attachments/assets/22ba555e-c553-4cfd-a565-078ec0801ad9
+
 
 | Gesture | Action |
 | --- | --- |
